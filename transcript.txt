@@ -1,0 +1,61 @@
+python examcoach.py
+you   > 
+coach > Please provide the subject or topic, the total number of questions, and the format (MCQ or open) for the exam.
+
+you   > 3 mcq questions on war
+coach > Here is your first question:
+
+**Question 1:** What event is often considered the immediate cause of World War I?
+
+A) The sinking of the Lusitania  
+B) The assassination of Archduke Franz Ferdinand  
+C) The invasion of Poland  
+D) The signing of the Treaty of Versailles  
+
+Please provide your answer (A, B, C, or D).
+
+you   > a
+coach > Here is your second question:
+
+**Question 2:** Which battle is considered the turning point of the American Civil War?
+
+A) Battle of Gettysburg  
+B) Battle of Antietam  
+C) Battle of Bull Run  
+D) Battle of Fort Sumter  
+
+Please provide your answer (A, B, C, or D).
+
+you   > i have some problems give me a hint 
+coach > The turning point of the American Civil War is often associated with a significant Union victory that halted the Confederate advance into the North, and it took place in July 1863. Think about the major battles during that time. 
+
+Do you want to proceed with your answer?
+
+you   > c
+coach > Here is your third question:
+
+**Question 3:** Which treaty officially ended World War II in Europe?
+
+A) Treaty of Versailles  
+B) Treaty of Paris  
+C) Treaty of Berlin  
+D) Treaty of Potsdam  
+
+Please provide your answer (A, B, C, or D).
+
+you   > c
+
+[SYSTEM LOG: Just saved report.json to /home/abay/issai-project/exam-coach-agent]
+
+coach > Here is your exam report:
+
+- Total Questions: 3
+- Correct Answers: 0
+- Score: 0.0%
+
+**Strong Topics:** None yet  
+**To Improve:** War
+
+The report has been saved. If you have any questions about the exam or the topics, feel free to ask!
+
+you   > 
